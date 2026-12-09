@@ -14,9 +14,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Portfolio](https://shivam-portfolio-two-red.vercel.app)** · [code](https://github.com/Shivamcyber6/shivam-portfolio) | My site with its own backend: streaming AI assistant (RAG + Gemini), contact form on MongoDB, live GitHub stats | Next.js · TypeScript · MongoDB |
-| **AuraStream** | Video streaming platform with adaptive playback and Row Level Security | Next.js · PostgreSQL · Supabase |
-| **ClearFeed** | Chrome extension on the Chrome Web Store that hides distracting feeds | JavaScript · Chrome APIs |
+| **[Portfolio](https://shivam-portfolio-two-red.vercel.app)** · [code](https://github.com/Shivamcyber6/shivam-portfolio) | My site with its own backend: streaming AI assistant (RAG + Gemini), live GitHub stats, an interactive terminal and scroll animations | Next.js · TypeScript · Gemini API |
+| **[AuraStream](https://www.aurastream.cloud/)** | Video streaming platform with adaptive playback and Row Level Security | Next.js · PostgreSQL · Supabase |
+| **[Tempo Music Player](https://tempo-player.vercel.app/)** · [code](https://github.com/Shivamcyber6/mp3_njs) | Private music player that runs entirely in the browser: uploads stored in IndexedDB, playlists, Web Audio visualizer | Next.js · TypeScript · Web Audio API |
+| **[ClearFeed](https://chromewebstore.google.com/detail/clearfeed/pjhhcihepfhbglmkokbbiakkdnbaoiep)** | Chrome extension on the Chrome Web Store that hides distracting feeds | JavaScript · Chrome APIs |
 
 ### Tech I work with
 
